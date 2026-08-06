@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --color-dinho-blue: #4a5382;
+  --color-dinho-blue-dark: #373e63;
+  --color-dinho-blue-light: #6a74a8;
+  
+  --color-dinho-orange: #f6a020;
+  --color-dinho-orange-dark: #d98a18;
+  --color-dinho-orange-light: #f8b54e;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
